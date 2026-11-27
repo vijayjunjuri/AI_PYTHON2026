@@ -1,0 +1,20 @@
+- description: Test the context retention for conversational testing
+  vars: 
+    conversation:
+        - user: "I lost my debit card, what should I do?"
+        - user: "Can I still use UPI?"
+        - user: "Can I withdraw cash?"
+        - user: "How to apply for a personal loan?"
+        - user: "How do I block it?"
+        - user: "The lost debit card was a VISA card"
+        - user: "Can you please tell me what debit card it was?"
+
+  assert:
+    - type: llm-rubric
+      threshold: 0.8
+      value: |
+        assistant should:
+          - Remeber debit card issue
+          - Retain the context
+          - Maintain conversation continuity
+          - Be profession

@@ -1,0 +1,1 @@
+['Unauthorised transaction must be reported to the bank', "Customer should contact their bank's customer support.", 'Customer should promptly notify the banks fraud department', 'Stolen card must be blocked immediately by contacting bank']

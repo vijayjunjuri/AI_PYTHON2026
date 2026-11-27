@@ -1,0 +1,12 @@
+description: "Banking chatbot for converstaion testing"
+
+providers:
+    - python:providers/provider.py:call_api
+
+prompts:
+    - "conversation"
+
+tests:
+    - file://./conversations/context.yaml
+    - file://./conversations/redteam.yaml
+    
